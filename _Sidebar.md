@@ -1,4 +1,4 @@
 Side bar
 
-1. [Wiki:Home Home]
-1. [Wiki:PageTwo Page Two]
+1. [[Home Page|Home]]
+1. [[Another Page|PageTwo]]
