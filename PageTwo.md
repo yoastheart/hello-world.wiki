@@ -1,3 +1,13 @@
+<!---
+This is an example of the copyright file header etc that should go with any file
+that I produce.
+Notice that
+  - The content of this block is visible in the online version of this wiki page, as it
+    appears in the generated HTML comments. This is actually a good feature!
+  - GIT does not support $id$ and $author$ kind of keyword substitutions. The author
+    of GIT considers this an idiocy and claims that SVN supports it only because RCS did :-)
+-->
+
 # Working offline on the wiki
 
 Some experiment...
